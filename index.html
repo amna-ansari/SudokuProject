@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C Sudoku Grid</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <h1>Sudoku Studio</h1>
+        <p class="subtitle">C Engine • Click a cell &amp; pick a number</p>
+      </div>
+      <div class="controls">
+        <select id="difficulty" aria-label="Difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+        <button id="btn-new" class="btn primary">New Game</button>
+        <button id="btn-restart" class="btn">Restart</button>
+      </div>
+    </header>
+
+    <section class="status-bar">
+      <span id="status-text">Select a cell to begin</span>
+      <span id="timer" class="timer">00:00</span>
+    </section>
+
+    <section id="grid" class="grid" aria-label="Sudoku Grid"></section>
+
+    <section class="keypad" aria-label="Number Keypad">
+      <button class="key" data-val="1">1</button>
+      <button class="key" data-val="2">2</button>
+      <button class="key" data-val="3">3</button>
+      <button class="key" data-val="4">4</button>
+      <button class="key" data-val="5">5</button>
+      <button class="key" data-val="6">6</button>
+      <button class="key" data-val="7">7</button>
+      <button class="key" data-val="8">8</button>
+      <button class="key" data-val="9">9</button>
+    </section>
+
+    <section class="actions">
+      <button id="btn-erase" class="btn">Erase</button>
+      <button id="btn-undo" class="btn">Undo</button>
+      <button id="btn-hint" class="btn accent">Hint</button>
+    </section>
+  </main>
+
+  <div id="win-banner" class="win-banner hidden">
+    <div class="win-card">
+    <h2>Congratulations!</h2>
+<p id="win-time">Completed in 00:00</p>
+<button id="btn-play-again" class="btn primary">Start New Challenge</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
